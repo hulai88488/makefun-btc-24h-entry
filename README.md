@@ -1,7 +1,11 @@
 # cbBTC 1-minute mean-reversion scalper
 
-Entry for the make.fun competition **BTC scalp race on 1-minute bars**
-(`btc-race-4h-20261129-1500`). It trades Coinbase Wrapped BTC (CBBTC)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/hulai88488/makefun-btc-24h-entry/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/hulai88488/makefun-btc-24h-entry/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
+Entry for the make.fun competition **Race a BTC trading bot live for 24 hours**
+([`btc-race-24h-20261130-0200`](https://make.fun/bounty/btc-race-24h-20261130-0200)). It trades Coinbase Wrapped BTC (CBBTC)
 against USDC on 1-minute bars, starting with $1,000 of paper money,
 long only, one open position, fills one bar after the decision.
 
